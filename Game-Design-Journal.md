@@ -8,9 +8,22 @@
 **survey**:
 
 1. How would you compare this experience to navigating a regular maze (either in gameplay or on paper or in real life)?
+
+Most playtesters felt more disoriented in a digital maze than a real maze due to a lack of sense of direction. While most playtesters were able to navigate, they would often get turned around, and a few circled the beginning at least 3 times. Playtesters pointed out that in real mazes, there are often small differences between areas of a maze that are denoted either by objects or pictures to point out that they've been to this area before. These are signposts that would better guide the players through the maze and would allow them to use their sense of direction in relation to the signposts.
+
 2. Was something about the two different ‘modes’ confusing to you as a player?
+
+All playtesters unanimously agreed that the mechanic of switching between the two 'modes' was simple and easy to understand.
+
 3. You may or may not have made it to the segment with a ramp that only appears in ‘blue mode’. Would you be interested in more branching ideas with this concept of switching between two ‘modes’ (i.e. ramps, small puzzles, etc.)?
 
+Players agreed that small puzzles and ramps such as the one found near the end of the maze would denote progress and be an interesting addition to implement. I was given an insightful idea by Hazel to possibly incorporate a 'leap of faith' (where the player would have to switch 'modes' while jumping from one platform (red mode) to the next (blue mode).
+
+**playtest notes**
+
+* When you are standing in the middle of a wall that exists in the other mode and you switch to it, you clip into the wall. This was a more common problem than expected due to players not already knowing where the walls are. Perhaps future implementation would disable the feature if standing in the collision of the other maze, or push the player in a direction so as to keep them out of the geometry.
+*Even with the mouse click timer, if one holds the right mouse button, they rapid 'switch' between modes. One playtester was using this to his advantage to instantly see open pathways and it made the game much easier for him. If there is a way to disable this 'hold mouse' functionality, that would viably solve this issue.
+* All but one player were totally confused by the first correct path, and would continuously go down the 'wrong' path because it was longer and winding, instead of unveiling the correct path by walking down to the dead end and clicking. What might work to fix this is either incorporate this kind of puzzle farther into the game, or ease the player through it via some kind of tutorial or guidance to show them this is possible. All in all, scaling the difficulty of this first puzzle is key.
 
 ## **PLAYTEST 2**
 
