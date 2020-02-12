@@ -33,9 +33,21 @@ Players agreed that small puzzles and ramps such as the one found near the end o
 **survey**:
 1. How did it feel to only be able to move left and right?
 
+Most, if not all, players found this mechanic hit the sweet spot between challenging and difficult.
+
 2. Do you think limited controls that correlate with animal/bug/etc movements such as the crab are engaging and interesting to work around?
 
+Players responded positively to the crab only moving left and right, and were positive and receptive about possible future limited mobility/sensory mechanics involving animals/bugs/etc.
+
 3. How did it feel chasing collectibles from a side angle?
+
+Players commented on the concept of not being able to face the collectibles head on as they chased them, having to reorient themselves to face it. They found this new and interesting, and that it added some extra challenge.
+
+**playtest notes**
+
+* Playtesters would take a second to orient themselves and get used to moving in a solely left-right fashion in a 3D space.
+* A few playtesters enjoyed the idea of having a third person controller, so you could see yourself as a crab (which was initially a concept, but unfortunately fell through).
+
 
 ## **PLAYTEST 3**
 
