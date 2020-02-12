@@ -28,7 +28,14 @@ Players agreed that small puzzles and ramps such as the one found near the end o
 ## **PLAYTEST 2**
 
 **initial design question**:
-*
+* is a limited input motion (only left and right) engaging, allowing the player to work around it, or is it more of a nuisance?
+
+**survey**:
+1. How did it feel to only be able to move left and right?
+
+2. Do you think limited controls that correlate with animal/bug/etc movements such as the crab are engaging and interesting to work around?
+
+3. How did it feel chasing collectibles from a side angle?
 
 ## **PLAYTEST 3**
 
