@@ -58,8 +58,18 @@ Players commented on the concept of not being able to face the collectibles head
 
 1. How did it feel to only be able to 'move' by changing cameras?
 
+All players agreed that the movement was unique and encouraged visual exploration as opposed to movement. 
+
 2. Do you think there's something interesting about viewing one scene with many narrow and odd camera angles instead of a wide and complete shot?
+
+Players found the limited views mysterious and intriguing. At certain camera angles, they reported seeing just a tiny bit of the text that would be fully visible from another angle, and would want to find the proper camera angle to view the whole thing.
 
 3. Currently, there's a crude mechanic of shooting out projectiles into the scene. If this was implemented so as to only be able to shoot objects/enemies from these certain angles, would it make for compelling gameplay?
 
+Most players agreed that additional interact-ability would be a good addition to the game- while the observation through cameras is strong, some players considered pickups or other ways of interacting with the scene/text would be good. One player suggested shooting letters out instead of projectiles would be interesting, or being able to interact with the text already in the scene.
+
 **playtest notes**
+
+In terms of player testing, most players took a bit of time to understand how to cycle through cameras. Once they understood the mechanic, they took an exploratory approach, which was the desired one. Once players saw the first piece of text, they were searching for the rest of it, as intended. One player accidentally read the sentence backwards and it still functioned in context.
+
+Possible additions were suggested such as those already mentioned above, as well as possibly incorporating text that would read differently at different angles, or 3D text that could only be read at a specific angle.
