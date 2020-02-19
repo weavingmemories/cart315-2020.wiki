@@ -52,4 +52,14 @@ Players commented on the concept of not being able to face the collectibles head
 ## **PLAYTEST 3**
 
 **initial design question**:
-*
+* Does navigating different camera angles instead of a player character incite a voyeuristic curiosity?
+
+**survey**:
+
+1. How did it feel to only be able to 'move' by changing cameras?
+
+2. Do you think there's something interesting about viewing one scene with many narrow and odd camera angles instead of a wide and complete shot?
+
+3. Currently, there's a crude mechanic of shooting out projectiles into the scene. If this was implemented so as to only be able to shoot objects/enemies from these certain angles, would it make for compelling gameplay?
+
+**playtest notes**
